@@ -1,0 +1,83 @@
+keys,en,pl
+
+Weight_-1," Weight: Heavy"," Waga: Ciężki"
+Weight_0," Weight: Medium"," Waga: Przeciętna"
+Weight_1," Weight: Light"," Waga: Lekki"
+
+Difficulty_-1," Difficulty: Hard"," Trud: Trudny"
+Difficulty_0," Difficulty: Medium"," Trud: Umiarkowany"
+Difficulty_1," Difficulty: Easy"," Trud: Łatwy"
+
+Compatibility_-1," Compatibility: Small"," Zgodność: Mała"
+Compatibility_0," Compatibility: Decent"," Zgodność: Średnia"
+Compatibility_1," Compatibility: High"," Zgodność: Wysokia"
+
+Ubuntu_DESCRIPTIONS,"Ubuntu is one of the most popular and easy to handle linux distro. To many it's the first linux distribution, its highly recommended if you don't want to tinker with the terminal and just want things to work.","Ubuntu jest jedną z najbardziej popularnych i łatwych do opanowania dystrybucji linuxa. Dla wielu pierwsza dystubucja linuxa, jest wysoko polecana dla ludzi którzy nie chcą bawić się w konsoli i chcą żeby wszystko poprostu działało."
+Ubuntu_EXTRA,"Most popular","Najpopularniejsza"
+
+Debian_DESCRIPTIONS,"Debian is one of the oldest and most stable Linux distributions. It's known for its reliability, security and huge software repository. Although it can be a bit harder to set up than other, it's a great choice if you want a dependable system with plenty of customization options.","Debian jest jedną z najstarszych i najbardziej stabilnych dystrybucji Linuksa. Słynie z niezawodności, bezpieczeństwa oraz ogromnego repozytorium oprogramowania. Chociaż jego konfiguracja może być nieco trudniejsza niż w przypadku innych dystrybucji, jest świetnym wyborem dla osób szukających niezawodnego systemu z szerokimi możliwościami personalizacji."
+Debian_EXTRA,"Most popular","Najpopularniejsza"
+
+Mint_DESCRIPTIONS,"Linux Mint is a lightweight and beginner-friendly Linux distribution based on Ubuntu. It offers plenty of customization while keeping things simple and familiar. The Cinnamon edition is especially recommended for people who prefer the traditional Windows desktop layout, making the transition to Linux feel more natural.","Linux Mint to lekka i przyjazna dla początkujących dystrybucja Linuksa oparta na Ubuntu. Oferuje wiele możliwości personalizacji, zachowując przy tym prostotę i znajomy wygląd. Szczególnie polecana jest edycja Cinnamon, która przypomina tradycyjny układ pulpitu znany z systemu Windows, dzięki czemu przejście na Linuksa staje się bardziej naturalne."
+Mint_EXTRA,"Windows like","jak Windows"
+
+Lubuntu_DESCRIPTIONS,"Lubuntu is another Ubuntu-based distribution, but its main focus is being lightweight and resource-friendly. It uses the LXQt desktop environment, which makes it a great choice for older or less powerful computers. Despite its simplicity, it still offers a familiar desktop experience and access to Ubuntu's large software repository.","Lubuntu to kolejna dystrybucja oparta na Ubuntu, której głównym celem jest lekkość i niskie zużycie zasobów komputera. Wykorzystuje środowisko graficzne LXQt, dzięki czemu jest świetnym wyborem dla starszych lub mniej wydajnych komputerów. Mimo swojej prostoty oferuje znajomy wygląd pulpitu oraz dostęp do ogromnego repozytorium oprogramowania Ubuntu."
+Lubuntu_EXTRA,"Light as a feather","lekkie jak piórko"
+
+Zorin_DESCRIPTIONS,"Zorin OS is a user-friendly Linux distribution designed to make switching from Windows or macOS easier. It offers several desktop layouts, allowing you to customize its appearance to your liking. It's a good choice if you want something familiar without sacrificing customization.","Zorin OS to przyjazna dla użytkownika dystrybucja Linuksa, zaprojektowana z myślą o ułatwieniu przesiadki z systemów Windows lub macOS. Oferuje kilka układów pulpitu, dzięki czemu możesz dostosować jego wygląd do własnych upodobań. To dobry wybór dla osób szukających znajomego środowiska bez rezygnowania z możliwości personalizacji."
+
+Arch_DESCRIPTIONS,"Arch Linux is a highly customizable distribution known for its DIY (Do It Yourself) approach. Unlike most distros, it gives you very little out of the box, allowing you to build your system exactly how you want. It's especially popular among experienced Linux users who enjoy tinkering and having full control over their system.","Arch Linux to wysoce konfigurowalna dystrybucja znana z podejścia DIY („zrób to sam”). Oferuje niewiele gotowych rozwiązań, pozwalając użytkownikowi zbudować system według własnych potrzeb. Jest popularna wśród zaawansowanych użytkowników ceniących eksperymentowanie i pełną kontrolę nad systemem."
+Arch_EXTRA,"DIY Linux","DIY Linux"
+
+SteamOs_DESCRIPTIONS,"SteamOS is a Linux distribution developed by Valve, designed primarily for gaming. It's used on devices like the Steam Deck and Steam Machine, offering a console-like experience with access to Steam games. It uses Proton to run many Windows games on Linux, making it possible to play a large part of your Steam library without needing Windows.","SteamOS to dystrybucja Linuksa stworzona przez Valve z myślą o graczach. Jest używana w urządzeniach takich jak Steam Deck i Steam Machine. Dzięki technologii Proton pozwala uruchamiać wiele gier z Windowsa bez instalowania tego systemu."
+SteamOs_EXTRA,"by Valve","Przez Valve"
+
+CashyOs_DESCRIPTIONS,"CachyOS is an Arch-based distribution focused on performance and speed. It comes with various optimizations for modern processors and a tweaked kernel to improve responsiveness. It's also popular for gaming, offering plenty of tools and improvements out of the box without requiring the usual Arch setup.","CachyOS to dystrybucja oparta na Arch Linux, skupiająca się na wydajności i szybkości działania. Oferuje liczne optymalizacje dla nowoczesnych procesorów oraz zmodyfikowane jądro systemu. Jest popularna wśród graczy dzięki gotowym narzędziom i usprawnieniom, które nie wymagają ręcznej konfiguracji."
+
+Gentoo_DESCRIPTIONS,"Gentoo is one of the most customizable and demanding Linux distributions. Unlike most distros, it allows you to compile software specifically for your hardware and needs, giving you incredible control over your system. It's not very beginner-friendly, but it's a great choice for people who enjoy experimenting and squeezing every bit of performance out of their PC.","Gentoo to jedna z najbardziej konfigurowalnych i wymagających dystrybucji Linuksa. Pozwala kompilować oprogramowanie z myślą o własnym sprzęcie i potrzebach, dając użytkownikowi ogromną kontrolę nad systemem. Nie jest przyjazna dla początkujących, ale świetnie sprawdzi się u osób lubiących eksperymentować i optymalizować swój komputer."
+
+RedHat_DESCRIPTIONS,"Red Hat Enterprise Linux is a distribution mainly designed for businesses, servers and professional environments. It's known for its strong security, stability and long-term support. Unlike many desktop-focused distros, RHEL prioritizes reliability and is used by major companies like IBM, Dell, SAP and banks to power their servers and enterprise systems.","Red Hat Enterprise Linux (RHEL) to dystrybucja przeznaczona głównie dla firm i serwerów. Słynie z wysokiego poziomu bezpieczeństwa, stabilności i długoterminowego wsparcia. Jest wykorzystywana przez duże firmy, takie jak IBM, Dell i SAP, do obsługi serwerów i systemów biznesowych."
+RedHat_EXTRA,"Secure","Bezpieczny"
+
+Fedora_DESCRIPTIONS,"Fedora is a community-driven Linux distribution sponsored by Red Hat, known for offering newer software and technologies while maintaining good stability. It's often used by developers and Linux enthusiasts who want an up-to-date system without going fully experimental. It's also the foundation for several other distributions.","Fedora to rozwijana przez społeczność dystrybucja Linuksa wspierana przez Red Hat. Oferuje nowoczesne oprogramowanie i technologie, zachowując dobrą stabilność. Jest popularna wśród programistów i entuzjastów Linuksa szukających aktualnego systemu bez eksperymentalnych rozwiązań. Stanowi również podstawę dla kilku innych dystrybucji."
+
+Nobara_DESCRIPTIONS,"Nobara is a Fedora-based distribution that focuses on improving the everyday desktop experience. It comes with useful drivers, codecs and various tweaks already installed, reducing the need for manual setup. It's a good choice if you want a ready-to-use system with plenty of modern features.","Nobara to dystrybucja oparta na Fedorze, skupiająca się na ulepszeniu codziennego korzystania z komputera. Zawiera już zainstalowane przydatne sterowniki, kodeki i różne usprawnienia, dzięki czemu ogranicza potrzebę ręcznej konfiguracji systemu. To dobry wybór dla osób szukających gotowego do użytku systemu z wieloma nowoczesnymi funkcjami."
+
+Bazzite_DESCRIPTIONS,"Bazzite is a Fedora-based Linux distribution built for gaming. It comes with Steam, gaming tools and hardware-specific optimizations right out of the box. During installation, you can choose a version tailored to your graphics card, making setup much easier. With support for Steam, Proton and a Steam Deck-like experience, it's one of the best for people looking for Linux gaming.","Bazzite to dystrybucja Linuksa oparta na Fedorze, stworzona z myślą o graczach. Oferuje Steam, Proton i różne narzędzia gamingowe już po instalacji. Pozwala też wybrać wersję dostosowaną do karty graficznej, dzięki czemu konfiguracja jest znacznie łatwiejsza. Dodatkowo oferuje tryb przypominający Steam Decka."
+Bazzite_EXTRA,"Creator uses","Twórcę używa"
+
+LFS_DESCRIPTIONS,"Linux From Scratch isn't really a traditional distribution, but rather a project that teaches you how to build your own Linux system from the ground up. Almost everything is done manually, from compiling the kernel to installing basic tools. It offers incredible control, but requires a lot of time, patience and Linux knowledge.","Linux From Scratch (LFS) nie jest typową dystrybucją Linuksa, lecz projektem, który uczy, jak samodzielnie zbudować własny system od podstaw. Prawie wszystko wykonuje się ręcznie, od kompilacji jądra systemu po instalację podstawowych narzędzi. Zapewnia ogromną kontrolę nad systemem, ale wymaga dużo czasu, cierpliwości i wiedzy na temat Linuksa."
+LFS_EXTRA,"From Scratch"
+
+NixOs_DESCRIPTIONS,"NixOS is a unique Linux distribution known for its unusual approach to system configuration. Instead of manually changing settings, you describe your entire system in configuration files, making it easy to reproduce, share and roll back changes. It's a great choice for people who like experimenting and want their system to be predictable and easy to manage.","NixOS to wyjątkowa dystrybucja Linuksa, znana z nietypowego podejścia do konfiguracji. Cały system opisuje się za pomocą plików konfiguracyjnych, co ułatwia odtwarzanie ustawień i cofanie zmian. To świetny wybór dla osób, które lubią eksperymentować i mieć pełną kontrolę nad systemem."
+
+
+Gnu_DESCRIPTIONS,"What is GNU?
+GNU is a collection of free software and tools that, together with the Linux kernel, forms what we commonly call a Linux operating system. Linux itself is only the kernel, while GNU provides many of the essential tools needed to make a complete system. Most traditional Linux distributions are built using both.","Co to GNU?
+GNU to zbiór wolnego oprogramowania i narzędzi, które wraz z jądrem Linux tworzą system operacyjny powszechnie nazywany Linuksem. Sam Linux jest jedynie jądrem systemu, natomiast GNU dostarcza wiele podstawowych narzędzi niezbędnych do stworzenia kompletnego systemu operacyjnego. Większość tradycyjnych dystrybucji Linuksa korzysta z obu tych elementów."
+
+Linux_DESCRIPTIONS,"What is Linux?
+Linux is an open-source kernel, meaning it's the core part of an operating system that manages hardware, memory and running programs. On its own, it isn't a complete operating system. Combined with GNU tools and other software, it forms what we commonly call a Linux distribution.","Co to Linux?
+Linux to jądro systemu operacyjnego o otwartym kodzie źródłowym, które odpowiada za zarządzanie sprzętem, pamięcią oraz uruchomionymi programami. Samo w sobie nie stanowi kompletnego systemu operacyjnego. Dopiero po połączeniu z narzędziami GNU i innym oprogramowaniem tworzy to, co powszechnie nazywamy dystrybucją Linuksa."
+
+Desktop_DESCRIPTIONS,"A Desktop Environment (DE) is the graphical interface of an operating system. It provides things like windows, panels, menus, icons and settings, allowing you to use your computer without relying on the terminal. Different desktop environments offer different looks, features and levels of customization.","Środowisko graficzne (ang. Desktop Environment, DE) to graficzny interfejs systemu operacyjnego. Zapewnia takie elementy jak okna, panele, menu, ikony i ustawienia, umożliwiając korzystanie z komputera bez konieczności używania terminala. Różne środowiska graficzne oferują odmienny wygląd, funkcje oraz możliwości personalizacji."
+
+Keywords_DESCRIPTIONS,"Desktop Environment (DE):
+- Środowisko graficzne to interfejs systemu operacyjnego, który umożliwia korzystanie z komputera za pomocą okien, ikon, paneli i menu zamiast terminala.
+Kernel:
+- Kernel (jądro systemu) to podstawowa część systemu operacyjnego, która zarządza sprzętem, pamięcią i działającymi programami, umożliwiając im komunikację z komputerem,
+Repository:
+- Repozytorium to miejsce, w którym przechowywane są pakiety i aplikacje, umożliwiające ich pobieranie, instalowanie i aktualizowanie,
+Command Line / Terminal:
+- Terminal to narzędzie pozwalające komunikować się z systemem za pomocą wpisywanych komend zamiast interfejsu graficznego,
+Package Manager:
+- Menedżer pakietów to narzędzie służące do instalowania, aktualizowania i usuwania programów oraz zarządzania ich zależnościami."
+
+Layout_DESCRIPTIONS,"Each distro panel contains similar layout. It will contain what desktop it uses(with the picture), then name and three raitings:
+Weight - How much space it needs to operate and how good it runs on old devices,
+Difficulty - How hard it is to use and install different apps,
+Compatibility - How much apps and tools it can support without needing external tools.","Każdy panel dystrybucji ma podobny układ. Zawiera nazwę, środowisko graficzne (ze zdjęciem) oraz trzy główne oceny:
+Waga – Jak dużo zasobów potrzebuje i jak działa na starszych urządzeniach.
+Trudność – Jak trudno jest ją obsługiwać i instalować aplikacje.
+Zgodność – Jak wiele aplikacji obsługuje bez dodatkowych narzędzi."
+Layout_EXTRA,"Extra tag","Ekstra znacznik"

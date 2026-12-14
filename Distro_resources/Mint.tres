@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://r6o4soggla2p"]
+
+[ext_resource type="Texture2D" uid="uid://dxodsksh7re6h" path="res://Assets/Desktop Images/cinnamon.webp" id="1_l3xhf"]
+[ext_resource type="Texture2D" uid="uid://kpc1eo0aa7e3" path="res://Assets/Icons/Linux_Mint_logo_without_wordmark.png" id="2_ehivd"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_gjldl"]
+
+[resource]
+script = ExtResource("3_gjldl")
+Name = "Mint"
+zoom = 1.2
+icon = ExtResource("2_ehivd")
+icon_size = 0.06
+Sphere_size = 0.2
+Main_picture = ExtResource("1_l3xhf")
+Main_pic_size = 0.384
+Main_pic_offset = 200.0
+Weight = 1
+Difficulty = 1
+DE = "Cinnamon"
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

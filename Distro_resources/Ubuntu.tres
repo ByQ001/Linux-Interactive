@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://dw5ieda6rpute"]
+
+[ext_resource type="Texture2D" uid="uid://bybkpo6t4yuul" path="res://Assets/Desktop Images/Desktop_Ubuntu.png" id="1_efkpv"]
+[ext_resource type="Texture2D" uid="uid://ba2txmctdxgyu" path="res://Assets/Icons/OS_Ubuntu_23488.png" id="1_p2prj"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="2_efkpv"]
+
+[resource]
+script = ExtResource("2_efkpv")
+Name = "Ubuntu"
+icon = ExtResource("1_p2prj")
+Main_pic_offset = 60.0
+Difficulty = 1
+DE = "GNOME"
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

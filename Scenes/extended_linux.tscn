@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://bpbyb7jgk102j"]
+
+[ext_resource type="Script" uid="uid://dr4ec3vwpcled" path="res://Scripts/extended_linux.gd" id="1_46nch"]
+[ext_resource type="Script" uid="uid://dtrhkadx4om1t" path="res://Scripts/camera_l.gd" id="2_2rcyo"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="2_n6v1p"]
+[ext_resource type="Script" uid="uid://dclf2ji8wjnk1" path="res://Scripts/distro_name.gd" id="3_2rcyo"]
+[ext_resource type="Texture2D" uid="uid://b81cl8v7r5vf1" path="res://Assets/Orb.png" id="5_av2n2"]
+[ext_resource type="PackedScene" uid="uid://d2vf21uqn88ji" path="res://Scenes/Pinned_Distro_Node.tscn" id="6_c4lsk"]
+[ext_resource type="Texture2D" uid="uid://cfnvb0mo2r06t" path="res://Assets/Icons/OS_Linux_23399.png" id="7_hk7ki"]
+[ext_resource type="Texture2D" uid="uid://bm850e07lg5ld" path="res://Assets/UI/?icon.png" id="8_hk7ki"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="9_hk7ki"]
+[ext_resource type="Texture2D" uid="uid://dlq8qj50y3gbg" path="res://Assets/UI/DE_icon_w.png" id="10_b0fr2"]
+[ext_resource type="Texture2D" uid="uid://vkiugvd27eo0" path="res://Assets/Desktop Images/Desktop_example.png" id="10_hk7ki"]
+[ext_resource type="Texture2D" uid="uid://cul07v5k8j4kq" path="res://Assets/Icons/GNU.png" id="11_cc8q8"]
+[ext_resource type="Resource" uid="uid://dakwwcywwtcra" path="res://Distro_resources/Keywords.tres" id="12_4ydwq"]
+[ext_resource type="Resource" uid="uid://bya7hrmmjpehc" path="res://Distro_resources/Layout.tres" id="13_w5yn7"]
+
+[sub_resource type="Curve" id="Curve_hk7ki"]
+_limits = [0.0, 0.2, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 1.4461538, 0, 1, Vector2(0.13829789, 0.2), 0.0, 0.0, 0, 0, Vector2(0.73936164, 0.2), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Gradient" id="Gradient_b0fr2"]
+offsets = PackedFloat32Array(0, 0.24691358, 0.6193182, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Resource" id="Resource_f1lv6"]
+script = ExtResource("9_hk7ki")
+Exit_to_EL = true
+See_tags = false
+icon = ExtResource("8_hk7ki")
+icon_size = 30.0
+Sphere_size = 0.8
+Main_picture = ExtResource("7_hk7ki")
+Main_pic_size = 1.6
+Main_pic_offset = -820.0
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[sub_resource type="Resource" id="Resource_s6yd5"]
+script = ExtResource("9_hk7ki")
+Name = "Desktop"
+Exit_to_EL = true
+See_tags = false
+icon = ExtResource("10_b0fr2")
+icon_size = 10.0
+Main_picture = ExtResource("10_hk7ki")
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[sub_resource type="Resource" id="Resource_14m8y"]
+script = ExtResource("9_hk7ki")
+Name = "Gnu"
+Exit_to_EL = true
+See_tags = false
+icon = ExtResource("11_cc8q8")
+icon_size = 0.35
+Sphere_size = 0.6
+Main_picture = ExtResource("11_cc8q8")
+Main_pic_size = 0.5
+Main_pic_offset = -50.0
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[node name="Extended_linux" type="Node2D" unique_id=414045629]
+script = ExtResource("1_46nch")
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1605076256]
+zoom = Vector2(0.1, 0.1)
+script = ExtResource("2_2rcyo")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1473043921]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1391133658]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control" unique_id=1424568168]
+visible = false
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -13.975
+anchor_top = -15.4
+anchor_right = 15.05
+anchor_bottom = 1.15
+offset_left = -285.0
+offset_top = -280.0
+offset_right = 282.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Distro_name_l" type="RichTextLabel" parent="CanvasLayer/Control" unique_id=1177252975]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -203.00012
+offset_top = -90.99994
+offset_right = 196.99997
+offset_bottom = 56.00006
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.6, 0.6)
+pivot_offset = Vector2(200, 0)
+theme_override_fonts/normal_font = ExtResource("2_n6v1p")
+theme_override_font_sizes/normal_font_size = 82
+text = "Debian"
+horizontal_alignment = 1
+vertical_alignment = 2
+script = ExtResource("3_2rcyo")
+
+[node name="Orbs" type="CPUParticles2D" parent="." unique_id=1530512513]
+scale = Vector2(2, 2)
+amount = 1032
+texture = ExtResource("5_av2n2")
+lifetime = 10.0
+randomness = 1.0
+lifetime_randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(9000, 9000)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 100.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_curve = SubResource("Curve_hk7ki")
+color_ramp = SubResource("Gradient_b0fr2")
+
+[node name="Pined_nodes" type="Node2D" parent="." unique_id=623968347]
+position = Vector2(0, 208)
+
+[node name="Linux Explain" parent="Pined_nodes" unique_id=2130371238 instance=ExtResource("6_c4lsk")]
+position = Vector2(0, -208)
+data = SubResource("Resource_f1lv6")
+
+[node name="Desktop" parent="Pined_nodes" unique_id=1726202690 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("6_c4lsk")]
+position = Vector2(972, -512)
+data = SubResource("Resource_s6yd5")
+Connecting_node = NodePath("../Linux Explain")
+
+[node name="Gnu" parent="Pined_nodes" unique_id=1822321413 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("6_c4lsk")]
+position = Vector2(-1026, -583)
+data = SubResource("Resource_14m8y")
+Connecting_node = NodePath("../Linux Explain")
+
+[node name="keywords" parent="Pined_nodes" unique_id=1669061403 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("6_c4lsk")]
+position = Vector2(1159, -1372)
+data = ExtResource("12_4ydwq")
+Connecting_node = NodePath("../Desktop")
+
+[node name="Layout" parent="Pined_nodes" unique_id=1710698690 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("6_c4lsk")]
+position = Vector2(1979, -295)
+data = ExtResource("13_w5yn7")
+Connecting_node = NodePath("../Desktop")

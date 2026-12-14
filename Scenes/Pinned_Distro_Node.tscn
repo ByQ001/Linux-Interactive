@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://d2vf21uqn88ji"]
+
+[ext_resource type="Script" uid="uid://bailv3kp2ihhr" path="res://Scripts/pinned_distro_node.gd" id="1_2r5wn"]
+[ext_resource type="Script" uid="uid://ownmsj3w3ro4" path="res://Scripts/distro_node.gd" id="2_o10gv"]
+[ext_resource type="Texture2D" uid="uid://dbhfyt8qrtiwy" path="res://Assets/UI/Circle.png" id="3_ucuga"]
+[ext_resource type="Texture2D" uid="uid://bwvd77v5vouud" path="res://Assets/UI/dooted_line.png" id="4_ppcoj"]
+[ext_resource type="Script" uid="uid://h62xm8nmck0j" path="res://Scripts/arows.gd" id="5_fmbe1"]
+[ext_resource type="Texture2D" uid="uid://7xkvs8ftgfnb" path="res://Assets/UI/Arow.png" id="5_oflen"]
+[ext_resource type="Shader" uid="uid://de31do3aa64di" path="res://Reverse_colors.gdshader" id="6_ucuga"]
+[ext_resource type="Shader" uid="uid://d0hmb4767lxcy" path="res://Wave.gdshader" id="9_ppcoj"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="9_ucuga"]
+[ext_resource type="AudioStream" uid="uid://fx5fxe27qx57" path="res://Assets/Sounds/Node_hover.mp3" id="10_ppcoj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yfu60"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e4lxh"]
+radius = 152.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sg02i"]
+shader = ExtResource("6_ucuga")
+shader_parameter/flip = true
+shader_parameter/strength = 1.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_elapt"]
+shader = ExtResource("6_ucuga")
+shader_parameter/flip = false
+shader_parameter/strength = 1.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_msuf8"]
+shader = ExtResource("9_ppcoj")
+shader_parameter/strenght = 2.0
+shader_parameter/speed = 2.0
+
+[node name="Pinned_Distro_Node" type="Node2D" unique_id=2130371238]
+texture_filter = 1
+script = ExtResource("1_2r5wn")
+
+[node name="Pin" type="PinJoint2D" parent="." unique_id=499263199]
+node_a = NodePath("../Pinbody")
+node_b = NodePath("../Distro_Node")
+disable_collision = false
+softness = 16.0
+
+[node name="Pinbody" type="StaticBody2D" parent="." unique_id=796579084]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pinbody" unique_id=466483924]
+shape = SubResource("CircleShape2D_yfu60")
+
+[node name="Distro_Node" type="RigidBody2D" parent="." unique_id=1765951855]
+gravity_scale = 0.0
+lock_rotation = true
+script = ExtResource("2_o10gv")
+
+[node name="Sphere" type="Sprite2D" parent="Distro_Node" unique_id=1160168465]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_ucuga")
+
+[node name="Clickable_area" type="Area2D" parent="Distro_Node/Sphere" unique_id=810370233]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Distro_Node/Sphere/Clickable_area" unique_id=510148416]
+shape = SubResource("CircleShape2D_e4lxh")
+
+[node name="Icon" type="Sprite2D" parent="Distro_Node/Sphere" unique_id=327564290]
+scale = Vector2(2.4999998, 2.4999998)
+
+[node name="Connecting_line" type="Line2D" parent="Distro_Node" unique_id=12217917]
+z_index = -1
+texture_repeat = 2
+scale = Vector2(0.4, 0.4)
+points = PackedVector2Array(35, -27)
+width = 5.0
+texture = ExtResource("4_ppcoj")
+texture_mode = 1
+
+[node name="Container" type="Control" parent="." unique_id=102780717]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -64.0
+offset_top = -64.0
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 2
+
+[node name="Arows" type="Node2D" parent="Container" unique_id=1535740685]
+position = Vector2(64, 64)
+script = ExtResource("5_fmbe1")
+
+[node name="Arow2" type="Sprite2D" parent="Container/Arows" unique_id=6954491]
+material = SubResource("ShaderMaterial_sg02i")
+position = Vector2(-56, -56)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("5_oflen")
+flip_h = true
+
+[node name="Arow3" type="Sprite2D" parent="Container/Arows" unique_id=1755927621]
+material = SubResource("ShaderMaterial_elapt")
+position = Vector2(56, 56)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("5_oflen")
+flip_v = true
+
+[node name="Blip sound" type="AudioStreamPlayer2D" parent="." unique_id=957936636]
+scale = Vector2(0.4, 0.4)
+stream = ExtResource("10_ppcoj")
+volume_db = -5.0
+max_distance = 6000.0
+bus = &"SFX"
+
+[node name="Name" type="RichTextLabel" parent="." unique_id=16401771]
+visible = false
+material = SubResource("ShaderMaterial_msuf8")
+offset_right = 390.0
+offset_bottom = 94.0
+scale = Vector2(0.8, 0.8)
+theme_override_fonts/normal_font = ExtResource("9_ucuga")
+theme_override_font_sizes/normal_font_size = 64
+text = "
+"
+
+[node name="Name_line" type="Line2D" parent="." unique_id=216888692]
+z_index = -1
+points = PackedVector2Array(34, 20)
+width = 5.0
+joint_mode = 1
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[connection signal="mouse_entered" from="Distro_Node/Sphere/Clickable_area" to="." method="_on_clickable_area_mouse_entered"]
+[connection signal="mouse_exited" from="Distro_Node/Sphere/Clickable_area" to="." method="_on_clickable_area_mouse_exited"]

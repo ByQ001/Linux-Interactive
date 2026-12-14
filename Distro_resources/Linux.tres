@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://cj5kjnv2k7blr"]
+
+[ext_resource type="Texture2D" uid="uid://bybkpo6t4yuul" path="res://Assets/Desktop Images/Desktop_Ubuntu.png" id="1_0jhm4"]
+[ext_resource type="Texture2D" uid="uid://cfnvb0mo2r06t" path="res://Assets/Icons/OS_Linux_23399.png" id="1_yo3fu"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="2_0jhm4"]
+
+[resource]
+script = ExtResource("2_0jhm4")
+zoom = 0.8
+Enter_EL = true
+icon = ExtResource("1_yo3fu")
+icon_size = 0.9
+Sphere_size = 0.8
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

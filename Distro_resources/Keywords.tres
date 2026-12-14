@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://dakwwcywwtcra"]
+
+[ext_resource type="Texture2D" uid="uid://bdlfbb4u428jx" path="res://Assets/Desktop Images/Note_BG.png" id="1_y5mth"]
+[ext_resource type="Texture2D" uid="uid://ofh4akowg6kf" path="res://Assets/UI/k.png" id="2_y5mth"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_14um6"]
+
+[resource]
+script = ExtResource("3_14um6")
+Name = "Keywords"
+Exit_to_EL = true
+See_tags = false
+icon = ExtResource("2_y5mth")
+icon_size = 24.0
+Sphere_size = 0.2
+Main_picture = ExtResource("1_y5mth")
+Main_pic_size = 0.4
+Main_pic_offset = 500.0
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

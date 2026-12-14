@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://bc5q720g0wl1v"]
+
+[ext_resource type="Texture2D" uid="uid://bybkpo6t4yuul" path="res://Assets/Desktop Images/Desktop_Ubuntu.png" id="1_viotb"]
+[ext_resource type="Texture2D" uid="uid://btjc7eon6vjvi" path="res://Assets/Icons/Windows_logo_-_2021.svg.webp" id="2_7iv72"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_6h0ku"]
+
+[resource]
+script = ExtResource("3_6h0ku")
+Name = "Windows"
+icon = ExtResource("2_7iv72")
+icon_size = 0.2
+Sphere_size = 0.8
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

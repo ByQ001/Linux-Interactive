@@ -1,0 +1,467 @@
+[gd_scene format=3 uid="uid://5upc2mcqarpn"]
+
+[ext_resource type="Script" uid="uid://cbj83q7qiiwko" path="res://Scripts/distro_panel_scene.gd" id="1_rsk6b"]
+[ext_resource type="Texture2D" uid="uid://b81cl8v7r5vf1" path="res://Assets/Orb.png" id="2_3y2eu"]
+[ext_resource type="Script" uid="uid://ba75fcbkelvi2" path="res://Scripts/description_box.gd" id="2_oyanw"]
+[ext_resource type="Texture2D" uid="uid://olwjggc8lmml" path="res://Assets/images.png" id="3_k64co"]
+[ext_resource type="Script" uid="uid://ciaav4jaxo0v8" path="res://Scripts/canvas_layer.gd" id="4_k64co"]
+[ext_resource type="Script" uid="uid://bfyr0dok3natc" path="res://Scripts/Weight.gd" id="5_dodde"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="5_gnkbr"]
+[ext_resource type="Texture2D" uid="uid://dyne3mqt1mwsp" path="res://Assets/UI/tag_sprite.png" id="5_ouw4r"]
+[ext_resource type="Texture2D" uid="uid://bybkpo6t4yuul" path="res://Assets/Desktop Images/Desktop_Ubuntu.png" id="5_x4t3r"]
+[ext_resource type="Script" uid="uid://dsejkdqganv02" path="res://Scripts/difficulty.gd" id="6_ouw4r"]
+[ext_resource type="Script" uid="uid://lg4ylrxmntxv" path="res://Scripts/compatibility.gd" id="7_3y2eu"]
+[ext_resource type="Texture2D" uid="uid://dje5m41y5odg4" path="res://Assets/UI/tag_sprite_2.png" id="8_x7ibg"]
+[ext_resource type="Texture2D" uid="uid://c88ma7ioavxw4" path="res://Assets/UI/lite.png" id="9_h5fmq"]
+[ext_resource type="Script" uid="uid://c5xoqx6vj7gup" path="res://Scripts/name_tab.gd" id="11_75ksn"]
+[ext_resource type="Texture2D" uid="uid://cyeliepcjs5pi" path="res://Assets/UI/dif_icon.png" id="11_vl5mc"]
+[ext_resource type="Texture2D" uid="uid://10nol51wmy20" path="res://Assets/UI/comp_icon.png" id="13_32c6n"]
+[ext_resource type="AudioStream" uid="uid://bexxvn0y8riby" path="res://Assets/Sounds/Text_blip.mp3" id="13_w1f8l"]
+[ext_resource type="Texture2D" uid="uid://bgelql5s785np" path="res://Assets/UI/Name_tag_p.png" id="15_32c6n"]
+[ext_resource type="AudioStream" uid="uid://b3007sqy7scjj" path="res://Assets/Sounds/Tag_hover.wav" id="15_64fg3"]
+[ext_resource type="Script" uid="uid://bwkaboli32osg" path="res://Scripts/desktop_env_tag.gd" id="16_iqy04"]
+[ext_resource type="Texture2D" uid="uid://pknxmgacg0v1" path="res://Assets/UI/DE_icon.png" id="17_821ks"]
+[ext_resource type="Script" uid="uid://ba6gm4qcaw78o" path="res://Scripts/translate_button.gd" id="17_nwen2"]
+[ext_resource type="Script" uid="uid://632iyijsdca7" path="res://Scripts/picture.gd" id="17_x4t3r"]
+[ext_resource type="Texture2D" uid="uid://b74bkj7viwqwk" path="res://Assets/UI/trans_arows.png" id="18_0nraw"]
+[ext_resource type="Script" uid="uid://dtxo8whwldfe0" path="res://Scripts/extra_tag.gd" id="18_x4t3r"]
+[ext_resource type="Texture2D" uid="uid://ba6w07tufvpsn" path="res://Assets/UI/trans_T.png" id="19_821ks"]
+[ext_resource type="Texture2D" uid="uid://pse1i2saith1" path="res://Assets/UI/Extra_icon.png" id="19_gnkbr"]
+[ext_resource type="AudioStream" uid="uid://b87ynaoqcckpt" path="res://Assets/Sounds/Crank.mp3" id="22_8lp33"]
+
+[sub_resource type="Curve" id="Curve_x7ibg"]
+_limits = [0.0, 0.1, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.70869565, 0, 1, Vector2(0.1411043, 0.1), 0.0, 0.0, 0, 0, Vector2(0.7177914, 0.1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Gradient" id="Gradient_i5hyq"]
+offsets = PackedFloat32Array(0, 0.24691358, 0.6193182, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yfu60"]
+radius = 16.492422
+
+[node name="Distro_Panel_Scene" type="Node2D" unique_id=2032415902]
+texture_filter = 1
+script = ExtResource("1_rsk6b")
+
+[node name="Panel_camera" type="Camera2D" parent="." unique_id=235169769]
+position = Vector2(576, 324)
+
+[node name="Orbs" type="CPUParticles2D" parent="." unique_id=1024524655]
+position = Vector2(520, 280)
+amount = 16
+texture = ExtResource("2_3y2eu")
+lifetime = 10.0
+randomness = 1.0
+lifetime_randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(650, 400)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 50.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_curve = SubResource("Curve_x7ibg")
+color_ramp = SubResource("Gradient_i5hyq")
+
+[node name="Linux_orb" type="CPUParticles2D" parent="." unique_id=735166267]
+position = Vector2(520, 280)
+amount = 1
+texture = ExtResource("3_k64co")
+lifetime = 10.0
+speed_scale = 0.5
+lifetime_randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(650, 400)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 50.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_min = 0.05
+scale_amount_max = 0.1
+color_ramp = SubResource("Gradient_i5hyq")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1082907727]
+script = ExtResource("4_k64co")
+
+[node name="Tags" type="Control" parent="CanvasLayer" unique_id=626152240]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="specifications_List" type="Node2D" parent="CanvasLayer/Tags" unique_id=1898877517]
+texture_filter = 1
+position = Vector2(0, -680)
+
+[node name="Weight" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List" unique_id=1540815443]
+position = Vector2(-296, 456)
+scale = Vector2(4, 4)
+texture = ExtResource("5_ouw4r")
+script = ExtResource("5_dodde")
+
+[node name="Weight" type="RichTextLabel" parent="CanvasLayer/Tags/specifications_List/Weight" unique_id=2019244121]
+anchors_preset = -1
+anchor_left = 0.078125
+anchor_top = 0.18750048
+anchor_right = 2.526041
+anchor_bottom = 3.375
+offset_left = -64.0
+offset_top = -8.750008
+offset_right = 742.66675
+offset_bottom = 70.25
+scale = Vector2(0.1, 0.1)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 100
+text = "Light       ig"
+metadata/_edit_use_anchors_ = true
+
+[node name="Color_part" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List/Weight" unique_id=1637548551]
+self_modulate = Color(0.22352941, 0.6627451, 0.85882354, 1)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("8_x7ibg")
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List/Weight/Color_part" unique_id=578503671]
+position = Vector2(-42, 0)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("9_h5fmq")
+
+[node name="Hover_blip" type="AudioStreamPlayer2D" parent="CanvasLayer/Tags/specifications_List/Weight" unique_id=436288150]
+stream = ExtResource("15_64fg3")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="Difficulty" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List" unique_id=897339841]
+position = Vector2(-295.99997, 544)
+scale = Vector2(4, 4)
+texture = ExtResource("5_ouw4r")
+script = ExtResource("6_ouw4r")
+
+[node name="Difficulty_text" type="RichTextLabel" parent="CanvasLayer/Tags/specifications_List/Difficulty" unique_id=1762324143]
+anchors_preset = -1
+anchor_left = 0.078
+anchor_top = 0.1875
+anchor_right = 2.5260406
+anchor_bottom = 0.95300007
+offset_left = -63.984
+offset_top = -9.0
+offset_right = 742.6668
+offset_bottom = 111.252
+scale = Vector2(0.1, 0.1)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 100
+text = "Dificulty ig"
+metadata/_edit_use_anchors_ = true
+
+[node name="Color_part" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List/Difficulty" unique_id=675932899]
+self_modulate = Color(1, 0, 0.2784314, 1)
+position = Vector2(-7.6293945e-06, 0)
+texture = ExtResource("8_x7ibg")
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List/Difficulty/Color_part" unique_id=125303057]
+position = Vector2(-42, 0)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("11_vl5mc")
+
+[node name="Hover_blip" type="AudioStreamPlayer2D" parent="CanvasLayer/Tags/specifications_List/Difficulty" unique_id=1514540831]
+stream = ExtResource("15_64fg3")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="Compatibility" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List" unique_id=1841011868]
+position = Vector2(-295.99997, 632)
+scale = Vector2(4, 4)
+texture = ExtResource("5_ouw4r")
+script = ExtResource("7_3y2eu")
+
+[node name="Compatibility_text" type="RichTextLabel" parent="CanvasLayer/Tags/specifications_List/Compatibility" unique_id=27602333]
+offset_left = -54.0
+offset_top = -6.0
+offset_right = 1066.0
+offset_bottom = 126.5
+scale = Vector2(0.1, 0.1)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 100
+text = "Comp     ig"
+metadata/_edit_use_anchors_ = true
+
+[node name="Color_part" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List/Compatibility" unique_id=1432551099]
+self_modulate = Color(0.8980392, 0.63529414, 0.23137255, 1)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("8_x7ibg")
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/Tags/specifications_List/Compatibility/Color_part" unique_id=492372374]
+position = Vector2(-41, -1)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("13_32c6n")
+
+[node name="Hover_blip" type="AudioStreamPlayer2D" parent="CanvasLayer/Tags/specifications_List/Compatibility" unique_id=872651729]
+stream = ExtResource("15_64fg3")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="Name" type="Control" parent="CanvasLayer" unique_id=677654144]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -56.0
+offset_right = 20.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="Name_tab" type="Node2D" parent="CanvasLayer/Name" unique_id=940954282]
+texture_filter = 1
+position = Vector2(0, 176)
+script = ExtResource("11_75ksn")
+
+[node name="Name_texture_tab" type="Sprite2D" parent="CanvasLayer/Name/Name_tab" unique_id=290351099]
+position = Vector2(0, -48)
+scale = Vector2(4, 4)
+texture = ExtResource("15_32c6n")
+flip_v = true
+
+[node name="Name" type="RichTextLabel" parent="CanvasLayer/Name/Name_tab/Name_texture_tab" unique_id=1165421839]
+anchors_preset = -1
+anchor_top = 0.0340851
+anchor_right = 0.15100001
+anchor_bottom = 0.0340851
+offset_left = -32.75
+offset_top = -9.749872
+offset_right = 393.05032
+offset_bottom = 105.250984
+scale = Vector2(0.15, 0.15)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 100
+text = "-Linux-"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Description" type="Control" parent="CanvasLayer" unique_id=1898489480]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Description_box" type="Sprite2D" parent="CanvasLayer/Description" unique_id=994754322]
+texture_filter = 1
+position = Vector2(-592, 24)
+script = ExtResource("2_oyanw")
+
+[node name="Description" type="RichTextLabel" parent="CanvasLayer/Description/Description_box" unique_id=754357380]
+z_index = -1
+anchors_preset = -1
+anchor_right = 54.285645
+offset_left = 599.0
+offset_top = -17.0
+offset_right = 2079.0
+offset_bottom = 1062.9999
+scale = Vector2(0.35, 0.35)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 92
+bbcode_enabled = true
+text = "test"
+metadata/_edit_use_anchors_ = true
+
+[node name="Blip" type="AudioStreamPlayer2D" parent="CanvasLayer/Description/Description_box" unique_id=360736626]
+stream = ExtResource("13_w1f8l")
+bus = &"Text"
+
+[node name="Extra tags" type="Control" parent="CanvasLayer" unique_id=1323450046]
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -1152.0
+offset_top = -356.0
+offset_right = -1112.0
+offset_bottom = -316.0
+grow_horizontal = 0
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Extra_tag" type="Sprite2D" parent="CanvasLayer/Extra tags" unique_id=480828589]
+texture_filter = 1
+position = Vector2(1416, 545)
+scale = Vector2(4, 4)
+texture = ExtResource("5_ouw4r")
+flip_h = true
+script = ExtResource("18_x4t3r")
+
+[node name="Extra_text" type="RichTextLabel" parent="CanvasLayer/Extra tags/Extra_tag" unique_id=213256255]
+anchors_preset = -1
+anchor_left = -0.013671875
+anchor_right = 0.123046875
+offset_left = -54.25
+offset_top = -5.5
+offset_right = 1085.7498
+offset_bottom = 109.5
+scale = Vector2(0.1, 0.1)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 100
+text = "Extra tag"
+metadata/_edit_use_anchors_ = true
+
+[node name="Color_part" type="Sprite2D" parent="CanvasLayer/Extra tags/Extra_tag" unique_id=1264469012]
+self_modulate = Color(0.30588236, 0.8784314, 0.18431373, 1)
+position = Vector2(-11, 0)
+texture = ExtResource("8_x7ibg")
+flip_h = true
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/Extra tags/Extra_tag/Color_part" unique_id=1051976968]
+position = Vector2(40.5, -0.5)
+texture = ExtResource("19_gnkbr")
+
+[node name="Hover_blip" type="AudioStreamPlayer2D" parent="CanvasLayer/Extra tags/Extra_tag" unique_id=1853939575]
+stream = ExtResource("15_64fg3")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="Desktop_env_tag" type="Sprite2D" parent="CanvasLayer/Extra tags" unique_id=1713695542]
+texture_filter = 1
+position = Vector2(1416, 472)
+scale = Vector2(4, 4)
+texture = ExtResource("5_ouw4r")
+flip_h = true
+script = ExtResource("16_iqy04")
+
+[node name="DE_text" type="RichTextLabel" parent="CanvasLayer/Extra tags/Desktop_env_tag" unique_id=1255126251]
+offset_left = -55.5
+offset_top = -5.5
+offset_right = 1084.4998
+offset_bottom = 114.5
+scale = Vector2(0.1, 0.1)
+theme_override_fonts/normal_font = ExtResource("5_gnkbr")
+theme_override_font_sizes/normal_font_size = 100
+text = "Kde plazma"
+metadata/_edit_use_anchors_ = true
+
+[node name="Color_part" type="Sprite2D" parent="CanvasLayer/Extra tags/Desktop_env_tag" unique_id=1392909704]
+self_modulate = Color(0.60784316, 0.44705883, 0.8117647, 1)
+position = Vector2(-11, 0)
+texture = ExtResource("8_x7ibg")
+flip_h = true
+
+[node name="icon" type="Sprite2D" parent="CanvasLayer/Extra tags/Desktop_env_tag/Color_part" unique_id=986806321]
+position = Vector2(48.5, 0)
+texture = ExtResource("17_821ks")
+
+[node name="Hover_blip" type="AudioStreamPlayer2D" parent="CanvasLayer/Extra tags/Desktop_env_tag" unique_id=1811730865]
+stream = ExtResource("15_64fg3")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="Translation" type="Control" parent="CanvasLayer" unique_id=789137520]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_top = -40.0
+offset_right = 96.0
+grow_horizontal = 0
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="translate_button" type="Node2D" parent="CanvasLayer/Translation" unique_id=1743541857]
+texture_filter = 1
+position = Vector2(0, 56)
+scale = Vector2(2, 2)
+script = ExtResource("17_nwen2")
+
+[node name="Arrows" type="Sprite2D" parent="CanvasLayer/Translation/translate_button" unique_id=2109770072]
+texture = ExtResource("18_0nraw")
+
+[node name="T" type="Sprite2D" parent="CanvasLayer/Translation/translate_button" unique_id=620961358]
+texture = ExtResource("19_821ks")
+
+[node name="Trans_area" type="Area2D" parent="CanvasLayer/Translation/translate_button" unique_id=511990325]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Translation/translate_button/Trans_area" unique_id=501372144]
+shape = SubResource("CircleShape2D_yfu60")
+
+[node name="Crank_sound" type="AudioStreamPlayer2D" parent="CanvasLayer/Translation/translate_button" unique_id=1532978486]
+stream = ExtResource("22_8lp33")
+volume_db = 5.0
+bus = &"SFX"
+
+[node name="Main picture" type="Control" parent="CanvasLayer" unique_id=1394855518]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="Picture" type="Sprite2D" parent="CanvasLayer/Main picture" unique_id=1898146927]
+z_index = -1
+position = Vector2(404, 205.00002)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("5_x4t3r")
+script = ExtResource("17_x4t3r")
+
+[node name="Rect" type="Control" parent="CanvasLayer" unique_id=1099676008]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Rect" unique_id=4356098]
+visible = false
+z_index = 5
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -682.0
+offset_top = -424.5
+offset_right = 682.0
+offset_bottom = 424.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[connection signal="mouse_entered" from="CanvasLayer/Tags/specifications_List/Weight/Weight" to="CanvasLayer/Tags/specifications_List/Weight" method="_on_weight_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Tags/specifications_List/Weight/Weight" to="CanvasLayer/Tags/specifications_List/Weight" method="_on_weight_mouse_exited"]
+[connection signal="mouse_entered" from="CanvasLayer/Tags/specifications_List/Difficulty/Difficulty_text" to="CanvasLayer/Tags/specifications_List/Difficulty" method="_on_difficulty_text_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Tags/specifications_List/Difficulty/Difficulty_text" to="CanvasLayer/Tags/specifications_List/Difficulty" method="_on_difficulty_text_mouse_exited"]
+[connection signal="mouse_entered" from="CanvasLayer/Tags/specifications_List/Compatibility/Compatibility_text" to="CanvasLayer/Tags/specifications_List/Compatibility" method="_on_compatibility_text_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Tags/specifications_List/Compatibility/Compatibility_text" to="CanvasLayer/Tags/specifications_List/Compatibility" method="_on_compatibility_text_mouse_exited"]
+[connection signal="mouse_entered" from="CanvasLayer/Name/Name_tab/Name_texture_tab/Name" to="CanvasLayer/Name/Name_tab" method="_on_name_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Name/Name_tab/Name_texture_tab/Name" to="CanvasLayer/Name/Name_tab" method="_on_name_mouse_exited"]
+[connection signal="mouse_entered" from="CanvasLayer/Extra tags/Extra_tag/Extra_text" to="CanvasLayer/Extra tags/Extra_tag" method="_on_extra_text_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Extra tags/Extra_tag/Extra_text" to="CanvasLayer/Extra tags/Extra_tag" method="_on_extra_text_mouse_exited"]
+[connection signal="mouse_entered" from="CanvasLayer/Extra tags/Desktop_env_tag/DE_text" to="CanvasLayer/Extra tags/Desktop_env_tag" method="_on_de_text_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Extra tags/Desktop_env_tag/DE_text" to="CanvasLayer/Extra tags/Desktop_env_tag" method="_on_de_text_mouse_exited"]
+[connection signal="mouse_entered" from="CanvasLayer/Translation/translate_button/Trans_area" to="CanvasLayer/Translation/translate_button" method="_on_trans_area_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Translation/translate_button/Trans_area" to="CanvasLayer/Translation/translate_button" method="_on_trans_area_mouse_exited"]

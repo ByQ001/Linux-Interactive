@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://beoh8rj1j37p4"]
+
+[ext_resource type="Script" uid="uid://bnbt8kckbksja" path="res://Scripts/sound_slider.gd" id="1_a8b5k"]
+[ext_resource type="Texture2D" uid="uid://cxxee0xkstdt5" path="res://Assets/UI/PB_null.png" id="1_i73lh"]
+[ext_resource type="Texture2D" uid="uid://wy148uh357at" path="res://Assets/UI/PB_full.png" id="2_a8b5k"]
+[ext_resource type="Texture2D" uid="uid://cygjo5l36smjl" path="res://Assets/UI/-button.png" id="3_7adyg"]
+[ext_resource type="Texture2D" uid="uid://dfgmjusjurqul" path="res://Assets/UI/+button.png" id="5_53lgq"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="6_7adyg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i73lh"]
+size = Vector2(74, 32)
+
+[node name="Sound_slider" type="Node2D" unique_id=969055682]
+texture_filter = 1
+script = ExtResource("1_a8b5k")
+
+[node name="M_Button -" type="TextureButton" parent="." unique_id=1837461833]
+offset_left = -11.0
+offset_right = 5.0
+offset_bottom = 12.0
+texture_normal = ExtResource("3_7adyg")
+
+[node name="P_Button +" type="TextureButton" parent="." unique_id=924506304]
+offset_left = 43.0
+offset_right = 59.0
+offset_bottom = 12.0
+texture_normal = ExtResource("5_53lgq")
+flip_h = true
+
+[node name="Volume_bar" type="TextureProgressBar" parent="." unique_id=454823554]
+offset_right = 64.0
+offset_bottom = 12.0
+mouse_filter = 2
+max_value = 10.0
+value = 5.0
+texture_under = ExtResource("1_i73lh")
+texture_progress = ExtResource("2_a8b5k")
+
+[node name="Type" type="RichTextLabel" parent="." unique_id=1777456740]
+offset_left = -10.0
+offset_top = -15.0
+offset_right = 126.0
+offset_bottom = 19.0
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("6_7adyg")
+theme_override_font_sizes/normal_font_size = 32
+text = "Music"
+horizontal_alignment = 1
+
+[node name="Volume_number" type="RichTextLabel" parent="." unique_id=27713645]
+offset_left = -8.0
+offset_top = 10.0
+offset_right = 60.0
+offset_bottom = 26.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("6_7adyg")
+text = "5"
+
+[node name="Monile_area" type="Area2D" parent="." unique_id=511132211]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Monile_area" unique_id=1446103540]
+position = Vector2(24, 3)
+shape = SubResource("RectangleShape2D_i73lh")
+
+[connection signal="pressed" from="M_Button -" to="." method="_on_m_button__pressed"]
+[connection signal="pressed" from="P_Button +" to="." method="_on_p_button__pressed"]
+[connection signal="mouse_entered" from="Monile_area" to="." method="_on_monile_area_mouse_entered"]
+[connection signal="mouse_exited" from="Monile_area" to="." method="_on_monile_area_mouse_exited"]

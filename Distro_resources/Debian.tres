@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://c4tyox0voj2b4"]
+
+[ext_resource type="Texture2D" uid="uid://cemaiawc2u4iy" path="res://Assets/Desktop Images/1-plasma-nm.jpg" id="1_ydbr5"]
+[ext_resource type="Texture2D" uid="uid://c6yxor133uocf" path="res://Assets/Icons/debian-logo-1024x576.png" id="2_3w4a1"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="2_ydbr5"]
+
+[resource]
+script = ExtResource("2_ydbr5")
+Name = "Debian"
+zoom = 0.9
+icon = ExtResource("2_3w4a1")
+icon_size = 0.45
+Sphere_size = 0.5
+Main_picture = ExtResource("1_ydbr5")
+Main_pic_size = 0.6
+Main_pic_offset = -220.0
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

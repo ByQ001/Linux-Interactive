@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://cva5f6l08wmwu"]
+
+[ext_resource type="Texture2D" uid="uid://b2kvcm63yfn5g" path="res://Assets/Desktop Images/LFS.jpg" id="1_s6yd5"]
+[ext_resource type="Texture2D" uid="uid://cpb4sb53yfnv8" path="res://Assets/Icons/lfs.png" id="2_mpmmw"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_m0pi1"]
+
+[resource]
+script = ExtResource("3_m0pi1")
+Name = "LFS"
+icon = ExtResource("2_mpmmw")
+icon_size = 1.2
+Main_picture = ExtResource("1_s6yd5")
+Main_pic_size = 0.55
+Main_pic_offset = -200.0
+Weight = 1
+Difficulty = -1
+DE = "Any"
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

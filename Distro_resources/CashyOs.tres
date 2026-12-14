@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://deit8iei24rhp"]
+
+[ext_resource type="Texture2D" uid="uid://ceybiamrpo8xo" path="res://Assets/Desktop Images/hero_dark.Clya6HnN_Z1kUSVU.png" id="1_et6t0"]
+[ext_resource type="Texture2D" uid="uid://b81qwo6ffcfs3" path="res://Assets/Icons/CachyOS_Logo.svg.webp" id="2_e8626"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_3rpol"]
+
+[resource]
+script = ExtResource("3_3rpol")
+Name = "CashyOs"
+icon = ExtResource("2_e8626")
+icon_size = 0.2
+Main_picture = ExtResource("1_et6t0")
+Main_pic_size = 0.7
+Main_pic_offset = -400.0
+Weight = 1
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

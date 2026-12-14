@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://bbiwh4mgfu5ge"]
+
+[ext_resource type="Texture2D" uid="uid://bybkpo6t4yuul" path="res://Assets/Desktop Images/Desktop_Ubuntu.png" id="1_mk2q1"]
+[ext_resource type="Texture2D" uid="uid://hnr4lqi1jxjy" path="res://Assets/Icons/Finder_Icon_macOS_Big_Sur.png" id="2_4wkfk"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_enobi"]
+
+[resource]
+script = ExtResource("3_enobi")
+Name = "MacOs"
+icon = ExtResource("2_4wkfk")
+icon_size = 0.2
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

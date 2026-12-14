@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://cjomoddke84pr"]
+
+[ext_resource type="Texture2D" uid="uid://chqoy16f1fd5" path="res://Assets/Desktop Images/Lubuntu_20.10_Desktop_en.png" id="1_tgueh"]
+[ext_resource type="Texture2D" uid="uid://sl6kbuckf5sh" path="res://Assets/Icons/Lubuntu_logo_only.png" id="2_pom34"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_shy2o"]
+
+[resource]
+script = ExtResource("3_shy2o")
+Name = "Lubuntu"
+zoom = 1.2
+icon = ExtResource("2_pom34")
+icon_size = 0.2
+Sphere_size = 0.2
+Main_picture = ExtResource("1_tgueh")
+Main_pic_size = 0.39
+Main_pic_offset = 200.0
+Weight = 1
+DE = "LXQt"
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://du6saj27qb3iq"]
+
+[ext_resource type="Texture2D" uid="uid://dkunsgjv2k0qe" path="res://Assets/Desktop Images/Zorin_OS_17.3_Desktop.png" id="1_h0beb"]
+[ext_resource type="Texture2D" uid="uid://dolr4wnuuvwc7" path="res://Assets/Icons/Zorin_OS.png" id="2_rom76"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_l4yua"]
+
+[resource]
+script = ExtResource("3_l4yua")
+Name = "Zorin"
+zoom = 1.2
+icon = ExtResource("2_rom76")
+icon_size = 0.06
+Sphere_size = 0.2
+Main_picture = ExtResource("1_h0beb")
+Main_pic_size = 0.39
+Main_pic_offset = 200.0
+Difficulty = 1
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

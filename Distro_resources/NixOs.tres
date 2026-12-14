@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://dcr60vemnqiy3"]
+
+[ext_resource type="Texture2D" uid="uid://cmwi0l0w7tpkv" path="res://Assets/Desktop Images/nIXoS.jpeg" id="1_tuedi"]
+[ext_resource type="Texture2D" uid="uid://dt4vhuropsc3n" path="res://Assets/Icons/nixos.webp" id="2_81lxt"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_hsra6"]
+
+[resource]
+script = ExtResource("3_hsra6")
+Name = "NixOs"
+icon = ExtResource("2_81lxt")
+icon_size = 0.45
+Main_picture = ExtResource("1_tuedi")
+Main_pic_size = 0.39
+Main_pic_offset = 120.0
+Difficulty = -1
+DE = "Any"
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

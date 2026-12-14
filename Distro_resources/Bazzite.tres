@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://mmkw3q60tn6"]
+
+[ext_resource type="Texture2D" uid="uid://bohwk1h8vevro" path="res://Assets/Desktop Images/Bazzite(my dt).png" id="1_1x6ku"]
+[ext_resource type="Texture2D" uid="uid://tcpai8ack3j0" path="res://Assets/Icons/Bazzite_Logo.png" id="2_7t8lm"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_adkmp"]
+
+[resource]
+script = ExtResource("3_adkmp")
+Name = "Bazzite"
+icon = ExtResource("2_7t8lm")
+icon_size = 0.07
+Sphere_size = 0.3
+Main_picture = ExtResource("1_1x6ku")
+Main_pic_size = 0.35
+Difficulty = 1
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

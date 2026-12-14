@@ -1,0 +1,396 @@
+[gd_scene format=3 uid="uid://lt8nyoileqe0"]
+
+[ext_resource type="Script" uid="uid://cq73713m3gm6n" path="res://Scripts/camera.gd" id="1_2fo43"]
+[ext_resource type="Script" uid="uid://b4sv5xsrmplbw" path="res://Scripts/space.gd" id="1_bj3u6"]
+[ext_resource type="Texture2D" uid="uid://b81cl8v7r5vf1" path="res://Assets/Orb.png" id="2_wnfdr"]
+[ext_resource type="PackedScene" uid="uid://d2vf21uqn88ji" path="res://Scenes/Pinned_Distro_Node.tscn" id="4_wnfdr"]
+[ext_resource type="Resource" uid="uid://cj5kjnv2k7blr" path="res://Distro_resources/Linux.tres" id="5_b5rk8"]
+[ext_resource type="Resource" uid="uid://c4tyox0voj2b4" path="res://Distro_resources/Debian.tres" id="6_1fjq1"]
+[ext_resource type="Resource" uid="uid://dw5ieda6rpute" path="res://Distro_resources/Ubuntu.tres" id="7_kqa63"]
+[ext_resource type="Resource" uid="uid://r6o4soggla2p" path="res://Distro_resources/Mint.tres" id="8_0g28e"]
+[ext_resource type="Resource" uid="uid://cjomoddke84pr" path="res://Distro_resources/Lubuntu.tres" id="9_a3chf"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="9_p268w"]
+[ext_resource type="Resource" uid="uid://du6saj27qb3iq" path="res://Distro_resources/Zorin.tres" id="10_dkt48"]
+[ext_resource type="Texture2D" uid="uid://cwtgkjpbvve2s" path="res://Assets/Desktop Images/Rhel.webp" id="11_yxagq"]
+[ext_resource type="Texture2D" uid="uid://56tbth8rkiu3" path="res://Assets/Icons/Red Hat.svg" id="13_k6lkr"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="14_b5rk8"]
+[ext_resource type="Texture2D" uid="uid://bqdvred0weve0" path="res://Assets/Icons/Fedora-removebg-preview.png" id="14_v31e3"]
+[ext_resource type="Texture2D" uid="uid://cih1bfe23t2il" path="res://Assets/Desktop Images/Fedora.jpeg" id="14_y6i7n"]
+[ext_resource type="Resource" uid="uid://mmkw3q60tn6" path="res://Distro_resources/Bazzite.tres" id="15_msuf8"]
+[ext_resource type="Resource" uid="uid://bmqd35vpjvry2" path="res://Distro_resources/Nobara.tres" id="16_8epwv"]
+[ext_resource type="Texture2D" uid="uid://bn8g46pan7nl8" path="res://Assets/Desktop Images/arch-desktops.jpg" id="17_8epwv"]
+[ext_resource type="Texture2D" uid="uid://il4c1t7u7ksh" path="res://Assets/Icons/Arch_Linux__Crystal__icon.svg.webp" id="17_a3chf"]
+[ext_resource type="Texture2D" uid="uid://bvqq4b3jp0yr" path="res://Assets/Icons/SteamOs.png" id="18_dkt48"]
+[ext_resource type="PackedScene" uid="uid://ctggvtte2hns7" path="res://Scenes/button.tscn" id="19_7p2hp"]
+[ext_resource type="Texture2D" uid="uid://drsks8g3qufsp" path="res://Assets/Desktop Images/steamos-fastfetch-full-screen.png" id="19_v5urf"]
+[ext_resource type="Resource" uid="uid://deit8iei24rhp" path="res://Distro_resources/CashyOs.tres" id="19_yj4e6"]
+[ext_resource type="Script" uid="uid://u7dxd5wnku0h" path="res://Scripts/hiding_ui.gd" id="20_446ef"]
+[ext_resource type="Resource" uid="uid://l1awffmlcoii" path="res://Distro_resources/Gentoo.tres" id="20_v5urf"]
+[ext_resource type="AudioStream" uid="uid://bb01j46s3jlr7" path="res://Assets/Sounds/Swosh.mp3" id="20_y3i76"]
+[ext_resource type="Script" uid="uid://bsw3frhwkw55w" path="res://Scripts/settings_button.gd" id="21_bpkbg"]
+[ext_resource type="Resource" uid="uid://dcr60vemnqiy3" path="res://Distro_resources/NixOs.tres" id="21_yxagq"]
+[ext_resource type="AudioStream" uid="uid://dashj1aeccuxh" path="res://Assets/Sounds/Zoom_harmony.mp3" id="22_5v7eg"]
+[ext_resource type="Texture2D" uid="uid://ebu3kmktpxqa" path="res://Assets/UI/settings.png" id="22_bpkbg"]
+[ext_resource type="Script" uid="uid://dixgjcla8url" path="res://Scripts/settings_menu.gd" id="23_isj1v"]
+[ext_resource type="Texture2D" uid="uid://10nfjnsrraxt" path="res://Assets/UI/Settings_menu.png" id="25_xmg2a"]
+[ext_resource type="Resource" uid="uid://cva5f6l08wmwu" path="res://Distro_resources/LFS.tres" id="25_y6i7n"]
+[ext_resource type="PackedScene" uid="uid://4uisvuu4clur" path="res://Scenes/switch_button.tscn" id="25_yq4q2"]
+[ext_resource type="PackedScene" uid="uid://beoh8rj1j37p4" path="res://Scenes/sound_slider.tscn" id="27_5x04l"]
+[ext_resource type="Texture2D" uid="uid://ckyq8equ546pl" path="res://Assets/UI/Settings_menu2.png" id="27_htfm3"]
+[ext_resource type="Shader" uid="uid://d0hmb4767lxcy" path="res://Wave.gdshader" id="33_v5urf"]
+
+[sub_resource type="Curve" id="Curve_yfu60"]
+_limits = [0.0, 0.2, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 1.4461538, 0, 1, Vector2(0.13829789, 0.2), 0.0, 0.0, 0, 0, Vector2(0.73936164, 0.2), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Gradient" id="Gradient_e4lxh"]
+offsets = PackedFloat32Array(0, 0.24691358, 0.6193182, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Resource" id="Resource_x4t3r"]
+script = ExtResource("9_p268w")
+Name = "RedHat"
+icon = ExtResource("13_k6lkr")
+icon_size = 2.1
+Sphere_size = 0.5
+Main_picture = ExtResource("11_yxagq")
+Main_pic_size = 0.39
+Main_pic_offset = 120.0
+Weight = -1
+Difficulty = -1
+Compatibility = 1
+DE = "Gnome"
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[sub_resource type="Resource" id="Resource_b5rk8"]
+script = ExtResource("9_p268w")
+Name = "Fedora"
+icon = ExtResource("14_v31e3")
+icon_size = 0.4
+Main_picture = ExtResource("14_y6i7n")
+Main_pic_size = 1.0
+Main_pic_offset = -650.0
+Compatibility = 1
+DE = "Gnome"
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[sub_resource type="Resource" id="Resource_y3i76"]
+script = ExtResource("9_p268w")
+Name = "Arch"
+icon = ExtResource("17_a3chf")
+icon_size = 0.06
+Sphere_size = 0.6
+Main_picture = ExtResource("17_8epwv")
+Main_pic_size = 0.46
+Main_pic_offset = 50.0
+Weight = 1
+Difficulty = -1
+Compatibility = 1
+DE = "Any"
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[sub_resource type="Resource" id="Resource_446ef"]
+script = ExtResource("9_p268w")
+Name = "SteamOs"
+icon = ExtResource("18_dkt48")
+icon_size = 0.8
+Main_picture = ExtResource("19_v5urf")
+Main_pic_offset = 80.0
+Difficulty = 1
+Compatibility = -1
+Extra_tag = true
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"
+
+[sub_resource type="GDScript" id="GDScript_5x04l"]
+script/source = "extends Node2D
+
+func _ready() -> void:
+	self.modulate.a = 0.0
+
+func _process(delta: float) -> void:
+	if Global.Mobile_Mode:
+		show()
+	else:
+		hide()
+
+func Fade_in():
+	self.modulate.a = 0.0
+	show()
+	var tween = create_tween()
+	tween.tween_property(self, \"modulate:a\", 1.0, 2.0)
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_et6t0"]
+shader = ExtResource("33_v5urf")
+shader_parameter/strenght = 2.0
+shader_parameter/speed = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dkt48"]
+shader = ExtResource("33_v5urf")
+shader_parameter/strenght = 4.0
+shader_parameter/speed = 4.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bpkbg"]
+radius = 28.0
+
+[node name="Space" type="Node2D" unique_id=1394481998]
+script = ExtResource("1_bj3u6")
+
+[node name="Camera" type="Camera2D" parent="." unique_id=595769326]
+z_index = 1
+zoom = Vector2(0.05, 0.05)
+limit_left = -18000
+limit_top = -15000
+limit_right = 18000
+limit_bottom = 15000
+script = ExtResource("1_2fo43")
+
+[node name="Orbs" type="CPUParticles2D" parent="." unique_id=1116097814]
+scale = Vector2(2, 2)
+amount = 1032
+texture = ExtResource("2_wnfdr")
+lifetime = 10.0
+randomness = 1.0
+lifetime_randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(9000, 9000)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 100.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_curve = SubResource("Curve_yfu60")
+color_ramp = SubResource("Gradient_e4lxh")
+
+[node name="Pined_nodes" type="Node2D" parent="." unique_id=1941712293]
+position = Vector2(0, 208)
+
+[node name="Linux" parent="Pined_nodes" unique_id=2130371238 instance=ExtResource("4_wnfdr")]
+position = Vector2(0, -208)
+data = ExtResource("5_b5rk8")
+
+[node name="Debian" parent="Pined_nodes" unique_id=1406165463 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(681, -963)
+data = ExtResource("6_1fjq1")
+Connecting_node = NodePath("../Linux")
+
+[node name="Ubuntu" parent="Pined_nodes" unique_id=1958469956 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(288, -1360)
+data = ExtResource("7_kqa63")
+Connecting_node = NodePath("../Debian")
+
+[node name="Mint" parent="Pined_nodes" unique_id=1715373091 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(337, -2047)
+data = ExtResource("8_0g28e")
+Connecting_node = NodePath("../Ubuntu")
+
+[node name="Lubuntu" parent="Pined_nodes" unique_id=1005115961 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(994, -1698)
+data = ExtResource("9_a3chf")
+Connecting_node = NodePath("../Ubuntu")
+
+[node name="Zorin" parent="Pined_nodes" unique_id=972416318 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(1439, -1314)
+data = ExtResource("10_dkt48")
+Connecting_node = NodePath("../Ubuntu")
+
+[node name="RedHat" parent="Pined_nodes" unique_id=1196926558 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(-805, 948)
+data = SubResource("Resource_x4t3r")
+Connecting_node = NodePath("../Linux")
+
+[node name="Fedora" parent="Pined_nodes" unique_id=1062200691 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(-2234, 779)
+data = SubResource("Resource_b5rk8")
+Connecting_node = NodePath("../RedHat")
+
+[node name="Bazzite" parent="Pined_nodes" unique_id=1845585429 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(-1664, 2192)
+data = ExtResource("15_msuf8")
+Connecting_node = NodePath("../Fedora")
+
+[node name="Nobara" parent="Pined_nodes" unique_id=666005939 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(-3304, 214)
+data = ExtResource("16_8epwv")
+Connecting_node = NodePath("../Fedora")
+
+[node name="Arch linux" parent="Pined_nodes" unique_id=301626603 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(1524, 209)
+data = SubResource("Resource_y3i76")
+Connecting_node = NodePath("../Linux")
+
+[node name="SteamOs" parent="Pined_nodes" unique_id=596547717 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(2967, 313)
+data = SubResource("Resource_446ef")
+Connecting_node = NodePath("../Arch linux")
+
+[node name="CashyOs" parent="Pined_nodes" unique_id=1209222304 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(2054, 1374)
+data = ExtResource("19_yj4e6")
+Connecting_node = NodePath("../Arch linux")
+
+[node name="Gentoo Linux" parent="Pined_nodes" unique_id=1037171256 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(1272, 2627)
+data = ExtResource("20_v5urf")
+Connecting_node = NodePath("../Linux")
+
+[node name="NixOs" parent="Pined_nodes" unique_id=40714615 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(440, 1746)
+data = ExtResource("21_yxagq")
+Connecting_node = NodePath("../Linux")
+
+[node name="Linux from Scratch" parent="Pined_nodes" unique_id=879858804 node_paths=PackedStringArray("Connecting_node") instance=ExtResource("4_wnfdr")]
+position = Vector2(-990, -1802)
+data = ExtResource("25_y6i7n")
+Connecting_node = NodePath("../Linux")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=115387964]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=2121028740]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control" unique_id=608084878]
+visible = false
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -13.975
+anchor_top = -15.4
+anchor_right = 15.05
+anchor_bottom = 1.15
+offset_left = -285.0
+offset_top = -280.0
+offset_right = 282.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Mobile_buttons" type="Node2D" parent="CanvasLayer/Control" unique_id=468148077]
+script = SubResource("GDScript_5x04l")
+
+[node name="Button" parent="CanvasLayer/Control/Mobile_buttons" unique_id=1225044618 instance=ExtResource("19_7p2hp")]
+position = Vector2(-475, -7)
+scale = Vector2(4, 4)
+
+[node name="Button2" parent="CanvasLayer/Control/Mobile_buttons" unique_id=820384209 instance=ExtResource("19_7p2hp")]
+position = Vector2(-475, -86)
+scale = Vector2(4, 4)
+type = 1
+text = "Return"
+
+[node name="Hiding_Ui" type="Control" parent="CanvasLayer" unique_id=1915666817]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("20_446ef")
+
+[node name="Title" type="RichTextLabel" parent="CanvasLayer/Hiding_Ui" unique_id=891519296]
+material = SubResource("ShaderMaterial_et6t0")
+layout_mode = 0
+offset_left = 26.0
+offset_top = 2.9998775
+offset_right = 727.0
+offset_bottom = 354.99988
+scale = Vector2(0.6, 0.6)
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("14_b5rk8")
+theme_override_font_sizes/normal_font_size = 160
+text = "Linux
+Interactive"
+
+[node name="Creator" type="RichTextLabel" parent="CanvasLayer/Hiding_Ui" unique_id=2117109060]
+material = SubResource("ShaderMaterial_dkt48")
+layout_mode = 0
+offset_left = 14.0
+offset_top = 604.00006
+offset_right = 1164.0
+offset_bottom = 773.9998
+scale = Vector2(0.2, 0.2)
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("14_b5rk8")
+theme_override_font_sizes/normal_font_size = 160
+text = "by: Antoni Byczek"
+
+[node name="Swosh2" type="AudioStreamPlayer2D" parent="CanvasLayer/Hiding_Ui" unique_id=1441367040]
+position = Vector2(556, 608)
+stream = ExtResource("22_5v7eg")
+bus = &"SFX"
+
+[node name="Swosh" type="AudioStreamPlayer2D" parent="CanvasLayer/Hiding_Ui" unique_id=1438685896]
+position = Vector2(556, 608)
+stream = ExtResource("20_y3i76")
+bus = &"SFX"
+
+[node name="Settings_Button" type="Node2D" parent="CanvasLayer/Hiding_Ui" unique_id=1341585218]
+z_index = 1
+position = Vector2(1095, 590)
+script = ExtResource("21_bpkbg")
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/Hiding_Ui/Settings_Button" unique_id=1244261380]
+texture = ExtResource("22_bpkbg")
+
+[node name="Area2D" type="Area2D" parent="CanvasLayer/Hiding_Ui/Settings_Button" unique_id=2082358373]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Hiding_Ui/Settings_Button/Area2D" unique_id=593385285]
+shape = SubResource("CircleShape2D_bpkbg")
+
+[node name="Settings_menu" type="Control" parent="CanvasLayer/Hiding_Ui" unique_id=1096678518]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("23_isj1v")
+
+[node name="BG" type="Sprite2D" parent="CanvasLayer/Hiding_Ui/Settings_menu" unique_id=1489313118]
+position = Vector2(288, 932)
+scale = Vector2(4, 4)
+texture = ExtResource("25_xmg2a")
+
+[node name="Switch_Button" parent="CanvasLayer/Hiding_Ui/Settings_menu/BG" unique_id=1946498999 instance=ExtResource("25_yq4q2")]
+position = Vector2(0, -47)
+description = "This toggle when on will add new elements for a better mobile usage. Adds elements like the exit buttons. "
+
+[node name="Sound_slider" parent="CanvasLayer/Hiding_Ui/Settings_menu/BG" unique_id=969055682 instance=ExtResource("27_5x04l")]
+position = Vector2(-24.75, 5.25)
+description = "Changes the Music Volume.
+press the - and + to ajust"
+
+[node name="Sound_slider2" parent="CanvasLayer/Hiding_Ui/Settings_menu/BG" unique_id=1388421924 instance=ExtResource("27_5x04l")]
+position = Vector2(-24.75, 38)
+Name = "SFX"
+description = "Changes the SFX Volume.
+press the - and + to ajust"
+
+[node name="BG2" type="Sprite2D" parent="CanvasLayer/Hiding_Ui/Settings_menu/BG" unique_id=2071584223]
+position = Vector2(127.25, 0)
+texture = ExtResource("27_htfm3")
+
+[node name="Description" type="RichTextLabel" parent="CanvasLayer/Hiding_Ui/Settings_menu/BG/BG2" unique_id=987614689]
+offset_left = -56.25
+offset_top = -57.0
+offset_right = 518.74994
+offset_bottom = 506.74994
+scale = Vector2(0.2, 0.2)
+theme_override_fonts/normal_font = ExtResource("14_b5rk8")
+theme_override_font_sizes/normal_font_size = 64
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="CanvasLayer/Hiding_Ui/Settings_Button/Area2D" to="CanvasLayer/Hiding_Ui/Settings_Button" method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Hiding_Ui/Settings_Button/Area2D" to="CanvasLayer/Hiding_Ui/Settings_Button" method="_on_area_2d_mouse_exited"]

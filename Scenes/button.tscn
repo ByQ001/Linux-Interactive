@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ctggvtte2hns7"]
+
+[ext_resource type="Script" uid="uid://dxi4hqtlqbo76" path="res://button.gd" id="1_smycg"]
+[ext_resource type="Texture2D" uid="uid://bqhlq77dydt4a" path="res://Assets/UI/Space.png" id="2_iju5o"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="3_edukx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yfu60"]
+size = Vector2(34, 18)
+
+[node name="Button" type="Node2D" unique_id=1225044618]
+texture_filter = 1
+script = ExtResource("1_smycg")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=34714569]
+texture = ExtResource("2_iju5o")
+
+[node name="Text" type="RichTextLabel" parent="." unique_id=945568003]
+offset_left = -15.000001
+offset_top = -5.0000005
+offset_right = 135.0
+offset_bottom = 45.0
+scale = Vector2(0.2, 0.2)
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_edukx")
+theme_override_font_sizes/normal_font_size = 48
+text = "Shake"
+horizontal_alignment = 1
+
+[node name="Button_area" type="Area2D" parent="." unique_id=231294128]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Button_area" unique_id=556208171]
+shape = SubResource("RectangleShape2D_yfu60")
+
+[connection signal="mouse_entered" from="Button_area" to="." method="_on_button_area_mouse_entered"]
+[connection signal="mouse_exited" from="Button_area" to="." method="_on_button_area_mouse_exited"]

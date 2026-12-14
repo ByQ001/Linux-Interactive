@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b2633gdqm6adq"]
+
+[ext_resource type="Script" uid="uid://b3v1qfckpndqh" path="res://Scenes/null_scene.gd" id="1_6pwnc"]
+[ext_resource type="AudioStream" uid="uid://b87ynaoqcckpt" path="res://Assets/Sounds/Crank.mp3" id="2_xl3by"]
+[ext_resource type="Script" uid="uid://chf6j8bl0bwhr" path="res://Scripts/the_text!.gd" id="3_fcdnh"]
+
+[node name="Null_scene" type="Node2D" unique_id=734572487]
+script = ExtResource("1_6pwnc")
+
+[node name="Sound_test" type="AudioStreamPlayer2D" parent="." unique_id=907157035]
+stream = ExtResource("2_xl3by")
+
+[node name="The text!" type="RichTextLabel" parent="." unique_id=360766426]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_fcdnh")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DistroNodeData" format=3 uid="uid://l1awffmlcoii"]
+
+[ext_resource type="Texture2D" uid="uid://gnhpid24cdis" path="res://Assets/Desktop Images/kde-plasma.webp" id="1_gbx12"]
+[ext_resource type="Texture2D" uid="uid://c2ln4me8cs77d" path="res://Assets/Icons/Gentoo_Linux_logo_matte.svg.webp" id="2_lmjed"]
+[ext_resource type="Script" uid="uid://0tduvmmi5c6c" path="res://Scripts/Distro_Node_Data.gd" id="3_5s6vm"]
+
+[resource]
+script = ExtResource("3_5s6vm")
+Name = "Gentoo"
+icon = ExtResource("2_lmjed")
+icon_size = 0.05
+Main_picture = ExtResource("1_gbx12")
+Main_pic_size = 0.385
+Main_pic_offset = 150.0
+Weight = 1
+Difficulty = -1
+DE = "Any"
+metadata/_custom_type_script = "uid://0tduvmmi5c6c"

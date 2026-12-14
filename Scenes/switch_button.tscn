@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://4uisvuu4clur"]
+
+[ext_resource type="Script" uid="uid://dgmqq17ftpop3" path="res://switch_button.gd" id="1_bu1oc"]
+[ext_resource type="Texture2D" uid="uid://cihla26uj4pv6" path="res://Assets/UI/Switch_BG.png" id="2_pxgcc"]
+[ext_resource type="Texture2D" uid="uid://dvsktwrtexw64" path="res://Assets/UI/switch_ball.png" id="3_hqtmq"]
+[ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="4_pxgcc"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yfu60"]
+height = 52.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yfu60"]
+size = Vector2(68, 47)
+
+[node name="Switch_Button" type="Node2D" unique_id=1946498999]
+texture_filter = 1
+script = ExtResource("1_bu1oc")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=559937306]
+texture = ExtResource("2_pxgcc")
+
+[node name="Ball" type="Sprite2D" parent="." unique_id=1434855336]
+position = Vector2(-14, 0)
+texture = ExtResource("3_hqtmq")
+
+[node name="Switch_area" type="Area2D" parent="." unique_id=1788475241]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Switch_area" unique_id=1889553172]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_yfu60")
+
+[node name="Switch_name" type="RichTextLabel" parent="." unique_id=564114457]
+offset_left = -48.000004
+offset_top = 9.999999
+offset_right = 191.99997
+offset_bottom = 52.499992
+scale = Vector2(0.4, 0.4)
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_pxgcc")
+theme_override_font_sizes/normal_font_size = 32
+text = "Switch name"
+horizontal_alignment = 1
+
+[node name="Switch_state" type="RichTextLabel" parent="." unique_id=36258894]
+offset_left = -8.999998
+offset_top = 20.999998
+offset_right = 36.0
+offset_bottom = 56.0
+scale = Vector2(0.4, 0.4)
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_pxgcc")
+theme_override_font_sizes/normal_font_size = 32
+text = "Off"
+horizontal_alignment = 1
+
+[node name="Monile_area" type="Area2D" parent="." unique_id=2066765437]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Monile_area" unique_id=337360544]
+position = Vector2(0, 9.5)
+shape = SubResource("RectangleShape2D_yfu60")
+
+[node name="Switch" type="AudioStreamPlayer2D" parent="." unique_id=655782923]
+bus = &"SFX"
+
+[connection signal="mouse_entered" from="Switch_area" to="." method="_on_switch_area_mouse_entered"]
+[connection signal="mouse_exited" from="Switch_area" to="." method="_on_switch_area_mouse_exited"]
+[connection signal="mouse_entered" from="Monile_area" to="." method="_on_monile_area_mouse_entered"]
+[connection signal="mouse_exited" from="Monile_area" to="." method="_on_monile_area_mouse_exited"]
