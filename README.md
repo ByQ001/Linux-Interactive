@@ -1,5 +1,5 @@
 # **Linux Interactive**
-
+![Main Menu](Screenshots/LISS.png)
 > ⚠️ **Important!**
 >
 > This is a school project, not a finished application or professional tool. It was created for educational purposes as part of a school assignment.
