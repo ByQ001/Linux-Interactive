@@ -8,7 +8,8 @@
 
 [Play Linux Interactive on itch.io](https://byqab.itch.io/linux-interactive)
 
-**Password:** `1tcab`
+
+**Password:** `1tcab` (In some cases, this may be necessary)
 
 ## 📖 About
 
