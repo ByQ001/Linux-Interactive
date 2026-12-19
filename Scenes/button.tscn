@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ctggvtte2hns7"]
 
-[ext_resource type="Script" uid="uid://dxi4hqtlqbo76" path="res://button.gd" id="1_smycg"]
+[ext_resource type="Script" uid="uid://dxi4hqtlqbo76" path="res://Scripts/button.gd" id="1_smycg"]
 [ext_resource type="Texture2D" uid="uid://bqhlq77dydt4a" path="res://Assets/UI/Space.png" id="2_iju5o"]
 [ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="3_edukx"]
 

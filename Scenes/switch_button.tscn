@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://4uisvuu4clur"]
 
-[ext_resource type="Script" uid="uid://dgmqq17ftpop3" path="res://switch_button.gd" id="1_bu1oc"]
+[ext_resource type="Script" uid="uid://dgmqq17ftpop3" path="res://Scripts/switch_button.gd" id="1_bu1oc"]
 [ext_resource type="Texture2D" uid="uid://cihla26uj4pv6" path="res://Assets/UI/Switch_BG.png" id="2_pxgcc"]
 [ext_resource type="Texture2D" uid="uid://dvsktwrtexw64" path="res://Assets/UI/switch_ball.png" id="3_hqtmq"]
 [ext_resource type="FontFile" uid="uid://b2um5ba6rq58b" path="res://Assets/CutePixel.ttf" id="4_pxgcc"]

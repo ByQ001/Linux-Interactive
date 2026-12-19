@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://56j2o5n5oj82"
-path="res://.godot/imported/Linux_Logo_in_Linux_Libertine_Font.svg.webp-171926e9f85a44bb68f661a3011639bc.ctex"
+path="res://.godot/imported/Linux_Logo_in_Linux_Libertine_Font.svg.webp-613950bead756d16fa674fb98b209e8c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Linux_Logo_in_Linux_Libertine_Font.svg.webp"
-dest_files=["res://.godot/imported/Linux_Logo_in_Linux_Libertine_Font.svg.webp-171926e9f85a44bb68f661a3011639bc.ctex"]
+source_file="res://Assets/Icons/Linux_Logo_in_Linux_Libertine_Font.svg.webp"
+dest_files=["res://.godot/imported/Linux_Logo_in_Linux_Libertine_Font.svg.webp-613950bead756d16fa674fb98b209e8c.ctex"]
 
 [params]
 
