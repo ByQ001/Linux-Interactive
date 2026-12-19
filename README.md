@@ -36,6 +36,9 @@ You can switch between languages using the translation button in some cases.
 - this repo was create mainly for the hack clubs Expedition program submission.
 
 ## More screenshots:
-![In distro panel (ang translation)](Screenshots/IDPang.png)
-![In distro panel (pl translation)](Screenshots/IDPpl.png)
-![Zoom on a distro node](Screenshots/ZOADN.png)
+**In distro panel (ang translation)** <br>
+<img src="Screenshots/IDPang.png" width="600"> <br>
+**In distro panel (pl translation)** <br>
+<img src="Screenshots/IDPpl.png" width="600"> <br>
+**Zoom on a distro node** <br>
+<img src="Screenshots/ZOADN.png" width="600">
