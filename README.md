@@ -1,6 +1,6 @@
 # **Linux Interactive**
 <img src="Screenshots/LISS.png" width="800"> <br>
-> **🛈 Important!**
+> ### **🛈 Important!**
 >
 > This is a school project, not a finished project nor a tool. It was created for a school project.
 
@@ -8,8 +8,6 @@
 
 [Play Linux Interactive on itch.io](https://byqab.itch.io/linux-interactive)
 
-
-**Password:** `1tcab` (In some cases, this may be necessary)
 
 ## 🕮 About
 
@@ -21,6 +19,7 @@ Discover the general purpose of each distribution and compare statistics such as
 
 - **Godot Engine** – Game engine used to create the project.
 - **Pixabay** – Source of the sound effects.
+- **LibreSprite** - Program used to create sprites and textures 
 - **Textures and artwork** – Created by me, except for distribution logos and desktop environment images.
 
 ## ⚐ Supported Languages:
