@@ -1,5 +1,5 @@
 # **Linux Interactive**
-![Main Menu](Screenshots/LISS.png)
+<img src="Screenshots/LISS.png" width="800"> <br>
 > **🛈 Important!**
 >
 > This is a school project, not a finished project nor a tool. It was created for a school project.
