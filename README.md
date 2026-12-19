@@ -34,3 +34,8 @@ You can switch between languages using the translation button in some cases.
 - The interface may not display correctly on monitors with different resolutions or aspect ratios.
 - This project is no longer actively developed. Only minor fixes or changes may be made in the future.
 - this repo was create mainly for the hack clubs Expedition program submission.
+
+## More screenshots:
+![In distro panel (ang translation)](Screenshots/IDPang.png)
+![In distro panel (pl translation)](Screenshots/IDPpl.png)
+![Zoom on a distro node](Screenshots/ZOADN.png)
