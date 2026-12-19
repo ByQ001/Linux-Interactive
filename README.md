@@ -1,8 +1,8 @@
 # **Linux Interactive**
 ![Main Menu](Screenshots/LISS.png)
-> ⚠️ **Important!**
+> **🛈 Important!**
 >
-> This is a school project, not a finished application or professional tool. It was created for educational purposes as part of a school assignment.
+> This is a school project, not a finished project nor a tool. It was created for a school project.
 
 ## Play the Game
 
@@ -11,27 +11,26 @@
 
 **Password:** `1tcab` (In some cases, this may be necessary)
 
-## 📖 About
+## 🕮 About
 
 Explore various Linux distributions, ranging from Ubuntu to Gentoo, in this interactive game!
 
 Discover the general purpose of each distribution and compare statistics such as compatibility and difficulty.
 
-## 🛠️ Credits & Tools
+## ⚒ Credits & Tools
 
 - **Godot Engine** – Game engine used to create the project.
 - **Pixabay** – Source of the sound effects.
 - **Textures and artwork** – Created by me, except for distribution logos and desktop environment images.
 
-## 🌍 Supported Languages
+## ⚐ Supported Languages:
+- English
+- Polish
 
-The project supports:
-- English 🇬🇧
-- Polish 🇵🇱
+You can switch between languages using the translation button in some cases.
 
-You can switch between languages using the in-game language button.
-
-## ℹ️ Important Notes
+## 🛈 Important Notes
 
 - The interface may not display correctly on monitors with different resolutions or aspect ratios.
 - This project is no longer actively developed. Only minor fixes or changes may be made in the future.
+- this repo was create mainly for the hack clubs Expedition program submission.
