@@ -35,7 +35,7 @@ You can switch between languages using the translation button in some cases.
 - This project is no longer actively developed. Only minor fixes or changes may be made in the future.
 - this repo was create mainly for the hack clubs Expedition program submission.
 
-## More screenshots:
+## 🎞 More screenshots:
 **In distro panel (ang translation)** <br>
 <img src="Screenshots/IDPang.png" width="600"> <br>
 **In distro panel (pl translation)** <br>
